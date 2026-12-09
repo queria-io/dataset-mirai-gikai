@@ -1,9 +1,16 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: AIインタビュー
-description: |-
-  みらい議会のAIインタビューで、回答者が公開に同意した回答です。1 行が 1 件のインタビューで、回答者の立場・賛否と要約を持ちます。チームみらいが氏名・住所・連絡先など個人を識別できる情報を除いて公開しています。
+title:
+  ja: AIインタビュー
+  en: AI interviews
+description:
+  ja: |-
+    みらい議会のAIインタビューのうち、回答者が公開に同意した回答です。1 行が 1 件のインタビューで、回答者の立場・賛否と要約を収録しています。チームみらいが、氏名・住所・連絡先など個人を識別できる情報を除いて公開しています。
 
-  回答者やその関係者を識別・推測すること、そのために他の情報と照合することは、利用規約で禁止されています。
+    回答者やその関係者を識別・推測すること、そのために他の情報と照合することは、利用規約で禁止されています。
+  en: |-
+    Responses to the Mirai Gikai AI interviews that the respondents agreed to publish. Each row is one interview, with the respondent's role, stance, and a summary. Team Mirai publishes them after removing information that can identify individuals, such as names, addresses, and contact details.
+
+    The terms of use prohibit identifying or inferring the respondents or people related to them, and matching the data against other information for that purpose.
 primary_key: [report_id]
 sources: [interviews]
 columns:

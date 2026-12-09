@@ -1,18 +1,33 @@
 $schema: https://tabledoc.queria.io/schemas/dataset/v1.json
 name: mirai_gikai
-title: みらい議会
-description: |-
-  チームみらいが運営する「みらい議会」のオープンデータ API から取得したデータです。国会の法案の一覧（bills.bills）と、法案についてのAIインタビューの回答（interviews.reports・interviews.opinions・interviews.messages）のテーブルがあります。毎日、すべてを取得し直します。
+title:
+  ja: みらい議会
+  en: Mirai Gikai
+description:
+  ja: |-
+    チームみらいが運営する「みらい議会」のオープンデータ API から取得したデータです。国会の法案の一覧（bills.bills）と、法案についてのAIインタビューの回答（interviews.reports・interviews.opinions・interviews.messages）のテーブルがあります。毎日、すべてを取得し直します。
 
-  法案は法案名で shugiin.bills.bills の議案の件名と結合でき、そこから法令番号で e_gov.laws の法令と、審議した国会・委員会で kokkai.minutes.meetings の会議録と結合できます。法案のテーブルは法案を特定する項目と審議の状況だけを持ち、みらい議会の解説の文章は持ちません。
+    法案は法案名で shugiin.bills.bills の議案の件名と結合でき、そこから法令番号で e_gov.laws の法令と、審議した国会・委員会で kokkai.minutes.meetings の会議録と結合できます。法案のテーブルは法案を特定する項目と審議の状況だけを持ち、みらい議会の解説の文章は持ちません。
 
-  AIインタビューは、回答者が公開に同意した回答から、チームみらいが個人を識別できる情報を除いて公開しているものです。回答者やその関係者を識別・推測すること、そのために他の情報と照合することは利用規約で禁止されています。公開の対象から外れた回答は、次の取得で消えます。
+    AIインタビューは、回答者が公開に同意した回答から、チームみらいが個人を識別できる情報を除いて公開しているものです。回答者やその関係者を識別・推測すること、そのために他の情報と照合することは利用規約で禁止されています。公開の対象から外れた回答は、次の取得で消えます。
 
-  出典：
-  - データ出典：「みらい議会AIインタビュー（チームみらい）」
-  - データ提供元URL：https://gikai.team-mir.ai/
-  - 本規約のURL：https://gikai.team-mir.ai/developers/interview-data-terms
-  - ライセンス：CC BY 4.0
+    出典：
+    - データ出典：「みらい議会AIインタビュー（チームみらい）」
+    - データ提供元URL：https://gikai.team-mir.ai/
+    - 本規約のURL：https://gikai.team-mir.ai/developers/interview-data-terms
+    - ライセンス：CC BY 4.0
+  en: |-
+    Data retrieved from the open data API of "Mirai Gikai", operated by Team Mirai. It has a list of bills in the National Diet (bills.bills) and the responses to AI interviews about the bills (interviews.reports, interviews.opinions and interviews.messages). Everything is retrieved again every day.
+
+    Bills join by bill name with the subject of the bills in shugiin.bills.bills. From there they join by law number with the laws in e_gov.laws, and by the Diet session and committee that deliberated them with the minutes in kokkai.minutes.meetings. The bills table holds only the fields that identify a bill and the status of its deliberation. It does not hold the explanatory text of Mirai Gikai.
+
+    The AI interviews are responses whose respondents agreed to publication, published by Team Mirai after removing information that can identify individuals. The terms of use prohibit identifying or inferring respondents or people related to them, and cross-referencing with other information for that purpose. Responses that are no longer subject to publication disappear at the next retrieval.
+
+    Source:
+    - Data source: "Mirai Gikai AI Interview (Team Mirai)"
+    - Data provider URL: https://gikai.team-mir.ai/
+    - URL of the terms: https://gikai.team-mir.ai/developers/interview-data-terms
+    - License: CC BY 4.0
 image: cover.png
 topics:
   - みらい議会
