@@ -1,6 +1,12 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: AIインタビューの対話
-description: AIインタビューの対話の記録です。1 行が 1 回の発言で、message_number の順に並べると対話になります。
+title:
+  ja: AIインタビューの対話
+  en: AI interview messages
+description:
+  ja: |-
+    AIインタビューの対話の記録です。1 行が 1 回の発言で、message_number の順に並べると対話の流れになります。
+  en: |-
+    Transcripts of the AI interviews. Each row is one message, and sorting by message_number gives the conversation in order.
 primary_key: [report_id, message_number]
 sources:
   - id: interviews

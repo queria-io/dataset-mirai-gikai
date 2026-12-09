@@ -1,6 +1,12 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: AIインタビューの意見
-description: AIインタビューの要約に挙がった意見です。1 行が 1 件の意見です。
+title:
+  ja: AIインタビューの意見
+  en: AI interview opinions
+description:
+  ja: |-
+    AIインタビューの要約に挙がった意見です。1 行が 1 件の意見です。
+  en: |-
+    Opinions raised in the summaries of the AI interviews. Each row is one opinion.
 primary_key: [report_id, opinion_number]
 sources: [interviews]
 columns:
