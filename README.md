@@ -10,7 +10,7 @@
 | `interviews.messages` | 1 行が、インタビューの対話の 1 回の発言 |
 
 - 毎日、API からすべてを取得し直します。公開の対象から外れたインタビューは、次の取得で消えます
-- 法案のテーブルは、法案を特定する項目と審議の状況だけを持ちます。解説の文章はみらい議会の法案のページ（`url`）で読めます
+- 法案のテーブルは、法案を特定する項目と審議の状況だけを持ちます。解説の文章はみらい議会の法案のページ（`source_url`）で読めます
 - 法案名は衆議院の議案の件名と同じ書き方なので、`shugiin.bills.bills` の `title` と結合できます。同じ件名の議案が複数の国会にあるとき（毎年の給与法の改正など）は、提出日と衆議院の議案受理年月日で区別します
 - 2 件の法案をまとめた行は、法案名が「、」で区切って並びます
 
@@ -35,7 +35,7 @@ FROM mirai_gikai.bills.bills AS m
 JOIN shugiin.bills.bills AS s ON s.title = m.name
 QUALIFY row_number() OVER (
   PARTITION BY m.bill_id
-  ORDER BY abs(date_diff('day', s.shu_received_date, m.submitted_date))
+  ORDER BY abs(date_diff('day', s.house_of_representatives_received_date, m.submitted_date))
 ) = 1;
 ```
 
