@@ -35,7 +35,7 @@ FROM mirai_gikai.bills.bills AS m
 JOIN shugiin.bills.bills AS s ON s.title = m.name
 QUALIFY row_number() OVER (
   PARTITION BY m.bill_id
-  ORDER BY abs(date_diff('day', s.lower_house_received_date, m.submitted_date))
+  ORDER BY abs(date_diff('day', s.house_of_representatives_received_date, m.submitted_date))
 ) = 1;
 ```
 
