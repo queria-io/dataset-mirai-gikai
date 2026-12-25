@@ -14,13 +14,27 @@ sources:
     url: https://gikai.team-mir.ai/api/open-data/interviews
 columns:
   - name: report_id
-    title: インタビュー ID
-    description: interviews.reports の report_id と結合できる
+    title:
+      ja: インタビュー ID
+      en: Interview ID
+    description:
+      ja: interviews.reports の report_id と結合できる
+      en: Can be joined with report_id of interviews.reports
   - name: message_number
-    title: 番号
-    description: インタビューの中での発言の順番。1 から始まる
+    title:
+      ja: 番号
+      en: Number
+    description:
+      ja: インタビューの中での発言の順番。1 から始まる
+      en: Order of the utterance within the interview. Starts from 1
   - name: speaker
-    title: 話者
-    description: assistant（AI の聞き手）・user（回答者）
+    title:
+      ja: 話者
+      en: Speaker
+    description:
+      ja: assistant（AI の聞き手）・user（回答者）
+      en: assistant (AI interviewer) or user (respondent)
   - name: content
-    title: 発言
+    title:
+      ja: 発言
+      en: Speech
