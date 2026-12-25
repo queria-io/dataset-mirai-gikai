@@ -11,12 +11,24 @@ primary_key: [report_id, opinion_number]
 sources: [interviews]
 columns:
   - name: report_id
-    title: インタビュー ID
-    description: interviews.reports の report_id と結合できる
+    title:
+      ja: インタビュー ID
+      en: Interview ID
+    description:
+      ja: interviews.reports の report_id と結合できる
+      en: Can be joined with report_id of interviews.reports
   - name: opinion_number
-    title: 番号
-    description: インタビューの中での意見の順番。1 から始まる
+    title:
+      ja: 番号
+      en: Number
+    description:
+      ja: インタビューの中での意見の順番。1 から始まる
+      en: Order of the opinion within the interview. Starts from 1
   - name: title
-    title: 意見の見出し
+    title:
+      ja: 意見の見出し
+      en: Opinion heading
   - name: content
-    title: 意見の内容
+    title:
+      ja: 意見の内容
+      en: Content of opinion

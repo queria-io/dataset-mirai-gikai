@@ -15,26 +15,52 @@ primary_key: [report_id]
 sources: [interviews]
 columns:
   - name: report_id
-    title: インタビュー ID
+    title:
+      ja: インタビュー ID
+      en: Interview ID
   - name: bill_id
-    title: 法案 ID
-    description: bills.bills の bill_id と結合できる
+    title:
+      ja: 法案 ID
+      en: Bill ID
+    description:
+      ja: bills.bills の bill_id と結合できる
+      en: Can be joined with bill_id of bills.bills
   - name: bill_name
-    title: 法案名
+    title:
+      ja: 法案名
+      en: Bill name
   - name: stance
-    title: 賛否
-    description: for（賛成）・against（反対）・neutral（中立）
+    title:
+      ja: 賛否
+      en: For or against
+    description:
+      ja: for（賛成）・against（反対）・neutral（中立）
+      en: for (in favor), against (opposed), neutral
     dimension: categorical
   - name: role
-    title: 立場
-    description: general_citizen（一般市民）・daily_life_affected（生活に影響を受ける）・work_related（仕事で関わる）・subject_expert（専門家）など
+    title:
+      ja: 立場
+      en: Position
+    description:
+      ja: general_citizen（一般市民）・daily_life_affected（生活に影響を受ける）・work_related（仕事で関わる）・subject_expert（専門家）など
+      en: general_citizen (general citizen), daily_life_affected (daily life is affected), work_related (involved through work), subject_expert (expert), etc.
     dimension: categorical
   - name: role_title
-    title: 立場（表示名）
+    title:
+      ja: 立場（表示名）
+      en: Position (display name)
   - name: role_description
-    title: 立場の説明
-    description: インタビューの内容から作った、回答者の立場の説明
+    title:
+      ja: 立場の説明
+      en: Explanation of position
+    description:
+      ja: インタビューの内容から作った、回答者の立場の説明
+      en: Description of the respondent's position, created from the interview content
   - name: summary
-    title: 要約
+    title:
+      ja: 要約
+      en: Summary
   - name: created_at
-    title: 作成日時
+    title:
+      ja: 作成日時
+      en: Creation date and time
