@@ -55,6 +55,10 @@ spatial_coverage: [JP]
 update_frequency: daily
 schemas:
   - name: bills
-    title: 法案
+    title:
+      ja: 法案
+      en: Bills
   - name: interviews
-    title: AIインタビュー
+    title:
+      ja: AIインタビュー
+      en: AI interviews
