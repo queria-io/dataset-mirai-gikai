@@ -26,14 +26,23 @@ description:
     - License: CC BY 4.0
 image: cover.png
 topics:
-  - みらい議会
-  - チームみらい
-  - 国会
-  - 法案
-  - 法律案
-  - AIインタビュー
-  - 意見
-  - パブリックコメント
+  ja:
+    - みらい議会
+    - チームみらい
+    - 国会
+    - 法案
+    - 法律案
+    - AIインタビュー
+    - 意見
+    - パブリックコメント
+  en:
+    - Mirai Gikai
+    - Team Mirai
+    - National Diet
+    - bills
+    - AI interviews
+    - opinions
+    - public comments
 language: ja
 # AIインタビューは CC BY 4.0（みらい議会AIインタビューデータ利用規約）。
 # 法案 API には利用条件の表示が無いため、法案のテーブルは法案名・審議状況・日付・URL だけを持つ
