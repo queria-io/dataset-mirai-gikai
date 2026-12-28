@@ -1,4 +1,5 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: interviews.opinions
 title:
   ja: AIインタビューの意見
   en: AI interview opinions
